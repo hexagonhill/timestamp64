@@ -1,0 +1,6 @@
+[package]
+name        = "Timestamp64"
+description = "Very basic date/time handling"
+version     = "1.0.0"
+flix        = "0.67.0"
+authors     = ["John Doe <john@example.com>"]
