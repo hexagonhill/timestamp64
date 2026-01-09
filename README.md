@@ -13,6 +13,16 @@ The module doesn't contain a duration/time_diff type - only a Timestamp64 - this
 
 Contains functionality to try convert some date strings to year-month-day. The behavior is undefined when date is ambiguous Eg. "1-2-3", also if input values are outside calendar algorithm ranges and integer overflows.
 
+### Security
+Uses java.time.* interop for calculating timezone offsets. Not aware of how java achieves this but generally it is via using https://www.iana.org/time-zones 
+
+### flix.toml dependency
+```toml
+[dependencies]
+"github:hexagonhill/timestamp64" = { version = "1.0.0", security = "unrestricted" }
+...
+```
+
 
 
 
